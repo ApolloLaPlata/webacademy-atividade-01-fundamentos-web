@@ -69,3 +69,11 @@ Essa separação facilita manutenção, escalabilidade e segurança.
 ## Conclusão
 
 Compreender a história da web, o modelo cliente-servidor e a arquitetura em camadas é essencial para qualquer desenvolvedor. Esses conceitos são a base para as próximas etapas: HTML, CSS e JavaScript.
+
+---
+
+## Formulário respondido
+
+O questionário da Atividade 1 foi respondido no Google Forms. O comprovante está disponível no arquivo [`print-formulario-respondido.jpeg`](./print-formulario-respondido.jpeg) deste repositório.
+
+**Status:** "Sua resposta foi registrada." — enviado em 08/12/2026.
